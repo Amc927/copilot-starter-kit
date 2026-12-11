@@ -4,3 +4,27 @@
 
 # Local test / reference applications
 app_eco/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local IDE configuration
+.vscode/*
+!.vscode/extensions.json
+
+# CSK Context Graph (future)
+.csk-context/cache/
+.csk-context/graph.json
+.csk-context/index/
+.csk-context/memory/
